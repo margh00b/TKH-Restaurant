@@ -1,7 +1,19 @@
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
-
-body {
-  font-family: var(--font-dmSerifDisplay) !important;
-}
+@tailwind base;@tailwind components;@tailwind utilities;
+:root{--tkh-ink:#211b19;--tkh-muted:#766b65;--tkh-cream:#f8f4ed;--tkh-paper:#fffdf9;--tkh-wine:#681f2b;--tkh-wine-dark:#48141d;--tkh-gold:#bd8b48;--tkh-line:#e9e0d6}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--tkh-paper);color:var(--tkh-ink);font-family:Arial,Helvetica,sans-serif}button,input,select,textarea{font:inherit}::selection{background:#ead8c5;color:var(--tkh-wine-dark)}
+.tkh-display{font-family:Georgia,"Times New Roman",serif}.tkh-eyebrow{color:var(--tkh-gold);font-size:.7rem;font-weight:700;letter-spacing:.22em;text-transform:uppercase}
+.tkh-button{display:inline-flex;align-items:center;justify-content:center;gap:.55rem;min-height:48px;padding:.85rem 1.35rem;border:1px solid var(--tkh-wine);border-radius:3px;background:var(--tkh-wine);color:white;font-size:.78rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;transition:background .2s,border-color .2s,transform .2s}.tkh-button:hover{background:var(--tkh-wine-dark);border-color:var(--tkh-wine-dark);transform:translateY(-1px)}.tkh-button-outline{background:transparent;color:var(--tkh-wine)}.tkh-button-outline:hover{color:white}
+.tkh-section{width:min(1200px,calc(100% - 48px));margin-inline:auto}.tkh-input{width:100%;min-height:48px;padding:.8rem 1rem;border:1px solid #ded5cb;border-radius:3px;background:white;color:var(--tkh-ink);outline:none}.tkh-input:focus{border-color:var(--tkh-wine);box-shadow:0 0 0 3px rgb(104 31 43 / 9%)}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
+/* Restaurant operations use a distinct, high-contrast workspace. */
+.restaurant-shell{min-height:100vh;background:#f4f1ec;color:#211b19;padding:24px 0 40px}
+.restaurant-shell .bg-gray-100{background:#f8f4ed}
+.restaurant-shell .rounded-2xl{border-radius:8px}
+.restaurant-shell .shadow-2xl{box-shadow:0 12px 32px rgba(33,27,25,.10)}
+.restaurant-shell .shadow-lg{box-shadow:0 5px 18px rgba(33,27,25,.07)}
+.restaurant-shell .bg-orange-500{background:#681f2b}
+.restaurant-shell .bg-\[\#177a0e\]{background:#536b4c}
+.restaurant-shell .bg-\[\#af1c1c\]{background:#76605a}
+.restaurant-shell input,.restaurant-shell select{border:1px solid #ded5cb;border-radius:4px;background:#fff;padding:9px 11px}
+.restaurant-shell button{transition:background-color .18s ease,border-color .18s ease,transform .18s ease}
+.restaurant-shell button:focus-visible{outline:2px solid #bd8b48;outline-offset:2px}

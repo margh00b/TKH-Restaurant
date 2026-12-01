@@ -1,15 +1,2 @@
 import { Suspense } from "react";
-
-export default function CustSideLayout({
-    children,
-  }: {
-    children: React.ReactNode;
-  }) {
-    return (
-      <div>
-        <Suspense fallback={<div>Loading...</div>}>
-          {children}
-        </Suspense>
-      </div>
-    );
-  }
+export default function RestaurantLayout({children}:{children:React.ReactNode}){return <div className="restaurant-shell"><Suspense fallback={<div className="p-8 text-sm text-[#766b65]">Loading restaurant workspace...</div>}>{children}</Suspense></div>}
